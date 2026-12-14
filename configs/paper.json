@@ -1,0 +1,68 @@
+{
+  "data": {
+    "sample_rate": 16000,
+    "max_audio_seconds": 12.0,
+    "waveform_mean": -0.00015812489282027625,
+    "waveform_std": 0.08983740200614226,
+    "text_max_length": 64,
+    "cache_shards_per_worker": 1
+  },
+  "model": {
+    "audio_model_name": "microsoft/wavlm-large",
+    "text_model_name": "FacebookAI/roberta-base",
+    "text_enabled": true,
+    "physical_enabled": true,
+    "physical_feature_set": "stable_v1",
+    "pooling": "attentive_stats",
+    "fusion_dim": 768,
+    "head_hidden_dim": 768,
+    "dropout": 0.35,
+    "unfreeze_audio_last_n": 6,
+    "gradient_checkpointing": false
+  },
+  "experiment": {
+    "cross_attention": {
+      "dim": 768,
+      "heads": 8,
+      "layers": 1,
+      "max_audio_tokens": 0,
+      "dropout": 0.1,
+      "output_dim": 768
+    },
+    "physical_gate": {
+      "token_dim": 128,
+      "heads": 4,
+      "layers": 2,
+      "dropout": 0.1
+    },
+    "swiglu_head": {
+      "expansion_dim": 1536,
+      "emotion_hidden_dim": 384,
+      "vad_hidden_dim": 256,
+      "dropout": 0.2
+    }
+  },
+  "task": {
+    "soft_labels": true,
+    "hard_target_source": "mapped_major",
+    "class_balance": "effective_num",
+    "effective_num_beta": 0.9999,
+    "max_class_weight": 5.0,
+    "focal_gamma": 0.0,
+    "vad_ccc_weight": 0.5
+  },
+  "train": {
+    "micro_batch_size": 8,
+    "eval_batch_size": 8,
+    "gradient_accumulation_steps": 4,
+    "epochs": 20,
+    "audio_learning_rate": 5e-06,
+    "new_module_learning_rate": 0.0001,
+    "weight_decay": 0.01,
+    "warmup_ratio": 0.1,
+    "max_grad_norm": 1.0,
+    "early_stopping_patience": 4,
+    "early_stopping_min_delta": 0.0005,
+    "precision": "bf16"
+  }
+}

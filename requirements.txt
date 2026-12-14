@@ -1,0 +1,12 @@
+torch==2.8.0
+transformers==4.51.3
+huggingface-hub==0.34.4
+tokenizers==0.21.4
+safetensors==0.6.2
+numpy==2.2.6
+pandas==2.2.3
+pyarrow==19.0.1
+scipy==1.15.3
+scikit-learn==1.6.1
+soundfile==0.13.1
+praat-parselmouth==0.4.7

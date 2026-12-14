@@ -1,0 +1,36 @@
+id,field,unit_tex,definition_tex
+1,speaking_rate,source,Retained dataset speaking-rate metadata; original estimator and scale are not reconstructed by this pipeline.
+2,pitch_mean,source,Retained dataset mean-pitch metadata; not replaced by the Praat values used for additional descriptors.
+3,pitch_std,source,Retained dataset pitch-variation metadata; source estimator is not inferred from the field name.
+4,rms,source,Retained dataset RMS metadata; its original waveform preprocessing is not reconstructed.
+5,relative_db,source,Retained dataset relative-dB metadata; the original reference level is not reconstructed.
+6,hf_lf_ratio_db,dB,$10\log_{10}[(P_{1500\text{--}4000}+\epsilon)/(P_{50\text{--}1500}+\epsilon)]$ from the median active-frame power spectrum.
+7,cpp_iqr,proxy,IQR of the custom cepstral-peak-prominence proxy defined in the preceding text. This is not a Praat power-cepstrogram summary.
+8,cpp_median,proxy,Median of the same custom active-frame cepstral prominence values.
+9,beta_0_500_db_per_khz,dB/kHz,Least-squares slope of $10\log_{10}$ power against frequency in kHz over 50--500 Hz; fewer than five valid spectral bins yields NaN.
+10,f1_median_hz,Hz,Median finite F1 at valid pitch times; F1 outside 150--1500 Hz is rejected.
+11,f2_iqr_hz,Hz,IQR of finite F2 at valid pitch times; F2 outside 500--4000 Hz is rejected.
+12,f0_range_log,unitless,95th minus 5th percentile of natural-log F0; requires at least three valid F0 values.
+13,f1_iqr_hz,Hz,IQR of finite F1 with the same pitch-time and range filters.
+14,envelope_cv,unitless,Standard deviation of all trimmed-frame RMS values divided by their mean plus $\epsilon$.
+15,beta_500_1500_db_per_khz,dB/kHz,"Power-spectrum slope over 500--1500 Hz, computed as for the lower band."
+16,articulation_rate_proxy_wps,words/s,"Count of English-word regex matches in the transcript divided by detected active-frame duration. This value uses text, not syllable detection."
+17,pause_ratio,unitless,One minus the fraction of energy-active frames within the trimmed utterance.
+18,max_pause_s,s,Longest inactive run of at least two frames (20 ms); zero when no such run exists.
+19,h1_h2_db,dB,"Median active-frame $20\log_{10}[(A_1+\epsilon)/(A_2+\epsilon)]$; harmonic amplitudes use local spectral maxima near interpolated F0 and twice F0, with bandwidth $\max(15\,\mathrm{Hz},0.08F0)$."
+20,mean_pause_s,s,Mean duration of inactive runs of at least two frames; zero if none exists.
+21,f2_median_hz,Hz,Median finite F2 under the same validity filters as the F2 IQR.
+22,energy_slope_db_per_s,dB/s,Least-squares slope of active-frame RMS dB against time; requires at least three active frames.
+23,end_energy_delta_db,dB,Median of the last quarter minus median of the first quarter of active-frame RMS dB; requires at least three active frames.
+24,hnr_median_db,dB,Median finite interpolated Praat cross-correlation HNR values.
+25,hnr_iqr_db,dB,IQR of finite interpolated HNR values.
+26,hnr_p10_db,dB,10th percentile of finite interpolated HNR values.
+27,tv_f0,unitless,Mean absolute successive difference of natural-log valid F0; requires at least three valid values. It is not F0 standard deviation divided by mean.
+28,burst_rate_hz,bursts/s,"Number of contiguous runs above $Q_{.75}+1.5\,\mathrm{IQR}$ of three-frame median-smoothed RMS, divided by trimmed-frame duration; zero with no bursts, NaN with fewer than five frames."
+29,duration_s,s,"Original decoded audio length divided by its source sample rate, before activity trimming and neural truncation."
+30,peak_abs,linear,Largest absolute original mono sample before DC removal and resampling.
+31,clip_ratio,unitless,Fraction of original mono samples with absolute amplitude at least 0.999.
+32,voiced_coverage,unitless,Energy-active frame fraction in the trimmed signal. The name is retained from code; this is not a pitch-derived voicing decision.
+33,pitch_coverage,unitless,Fraction of Praat pitch frames with valid F0. Zero when pitch tracking returns no frames.
+34,formant_coverage,unitless,"Fraction of pitch-grid frames with both valid F1 and F2, not only F1. Zero when no formant grid exists."
+35,snr_est_db,dB,$10\log_{10}[(\operatorname{median}RMS^2_{active}+\epsilon)/(\operatorname{median}RMS^2_{inactive}+\epsilon)]$; missing if there are no active frames or fewer than two inactive frames.
