@@ -57,4 +57,4 @@ python -m rmser.report --runs runs --bootstrap
 
 所有检查点均以 Dev Macro-F1 选择，测试时直接做八类 argmax。`--bootstrap` 需要完整的 12 份本地测试预测，按录音组做 5,000 次配对抽样。`runs/` 中含逐条数据，请勿公开。
 
-引用参见 [CITATION.cff](CITATION.cff)。本仓库代码采用 [MIT 许可证](LICENSE) 开源。语料、预训练模型和第三方依赖分别遵循各自的使用条款。
+引用参见 [CITATION.cff](CITATION.cff)。本仓库代码采用 [MIT-NC（MIT 非商业许可）](LICENSE)：允许非商业用途的自由使用，商业用途须事先取得版权所有者书面许可。语料、预训练模型和第三方依赖分别遵循各自的使用条款。
