@@ -1,16 +1,24 @@
-MIT License
+MIT Non-Commercial License (MIT-NC)
 
 Copyright (c) 2026 RM-SER contributors
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
+of this software and associated documentation files (the "Software"), to use,
+copy, modify, merge, publish, and distribute copies of the Software for
+NON-COMMERCIAL PURPOSES ONLY, and to permit persons to whom the Software is
 furnished to do so, subject to the following conditions:
 
-The above copyright notice and this permission notice shall be included in all
+1. The above copyright notice and this permission notice shall be included in all
 copies or substantial portions of the Software.
+
+2. Non-Commercial Restriction: The Software and any derivative works thereof
+shall not be used, reproduced, distributed, sublicensed, or sold for commercial
+purposes. "Commercial purposes" means any use primarily intended for or directed
+toward commercial advantage, monetary compensation, or private financial gain,
+including but not limited to incorporation into commercial products or services,
+paid consulting or training services, or internal business operations of a
+for-profit organization. Any commercial use requires prior written permission
+from the copyright holders.
 
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
 IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
