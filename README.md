@@ -91,4 +91,4 @@ See [CITATION.cff](CITATION.cff) for the author list. The manuscript can be cite
 }
 ```
 
-The code is released under the [MIT License](LICENSE). The dataset, pretrained models and third-party dependencies remain subject to their respective terms.
+The code is released under the [MIT Non-Commercial License (MIT-NC)](LICENSE) — free for non-commercial use only; commercial use requires prior written permission. The dataset, pretrained models and third-party dependencies remain subject to their respective terms.
