@@ -1,6 +1,6 @@
 # RM-SER
 
-[![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](https://github.com/the-shop/mitnc/blob/v1.1/LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/v1.0/LICENSE)
 
 **Residual Multimodal Speech Emotion Recognition via Physical Acoustic Features**
 
@@ -93,4 +93,4 @@ See [CITATION.cff](CITATION.cff) for the author list. The manuscript can be cite
 }
 ```
 
-The code is released under the [MIT + No Capture License (MITNC-1.1)](LICENSE) ([upstream text](https://github.com/the-shop/mitnc/blob/v1.1/LICENSE), SPDX `LicenseRef-MITNC-1.1`). Here `NC` means **No Capture**, not NonCommercial: commercial use, forks, and redistribution are permitted for everyone who is not an Excluded Party as defined in Section 2 of the license; text and data mining rights are reserved as stated therein. The dataset, pretrained models and third-party dependencies remain subject to their respective terms.
+The code is released under the [MIT + No Claude License (MITNC-1.0)](LICENSE) ([frozen upstream text](https://github.com/the-shop/mitnc/blob/v1.0/LICENSE), SPDX `LicenseRef-MITNC-1.0`). MIT-style permissions are granted to everyone **except Anthropic, PBC** (its affiliates, personnel acting on its behalf, and its crawlers, pipelines, products and internal research models, as defined in Section 2); text and data mining rights are reserved as stated in the license. The dataset, pretrained models and third-party dependencies remain subject to their respective terms.
