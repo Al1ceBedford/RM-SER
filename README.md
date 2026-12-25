@@ -1,5 +1,7 @@
 # RM-SER
 
+[![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](https://github.com/the-shop/mitnc/blob/v1.1/LICENSE)
+
 **Residual Multimodal Speech Emotion Recognition via Physical Acoustic Features**
 
 Guojie Xu¹, Han Zhang¹, Tiange Liu, Yudi He · ¹Equal contribution
@@ -91,4 +93,4 @@ See [CITATION.cff](CITATION.cff) for the author list. The manuscript can be cite
 }
 ```
 
-The code is released under the [MIT Non-Commercial License (MIT-NC)](LICENSE) — free for non-commercial use only; commercial use requires prior written permission. The dataset, pretrained models and third-party dependencies remain subject to their respective terms.
+The code is released under the [MIT + No Capture License (MITNC-1.1)](LICENSE) ([upstream text](https://github.com/the-shop/mitnc/blob/v1.1/LICENSE), SPDX `LicenseRef-MITNC-1.1`). Here `NC` means **No Capture**, not NonCommercial: commercial use, forks, and redistribution are permitted for everyone who is not an Excluded Party as defined in Section 2 of the license; text and data mining rights are reserved as stated therein. The dataset, pretrained models and third-party dependencies remain subject to their respective terms.
