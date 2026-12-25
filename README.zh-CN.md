@@ -57,4 +57,4 @@ python -m rmser.report --runs runs --bootstrap
 
 所有检查点均以 Dev Macro-F1 选择，测试时直接做八类 argmax。`--bootstrap` 需要完整的 12 份本地测试预测，按录音组做 5,000 次配对抽样。`runs/` 中含逐条数据，请勿公开。
 
-引用参见 [CITATION.cff](CITATION.cff)。本仓库代码采用 [MIT + No Capture 许可证（MITNC-1.1）](LICENSE)（[上游原文](https://github.com/the-shop/mitnc/blob/v1.1/LICENSE)，SPDX 标识 `LicenseRef-MITNC-1.1`）。这里的 `NC` 指 **No Capture（反知识圈占）**而非 NonCommercial：只要不属于许可证第 2 节定义的“排除方（Excluded Party）”，商用、分支修改和再分发均自由允许；文本与数据挖掘（TDM）权利按许可证条款保留。语料、预训练模型和第三方依赖分别遵循各自的使用条款。
+引用参见 [CITATION.cff](CITATION.cff)。本仓库代码采用 [MIT + No Claude 许可证（MITNC-1.0）](LICENSE)（[上游冻结原文](https://github.com/the-shop/mitnc/blob/v1.0/LICENSE)，SPDX 标识 `LicenseRef-MITNC-1.0`）：除 **Anthropic, PBC**（及其关联方、代表其行事的人员，以及其爬虫、训练/评估管线、产品和内部研究模型等许可证第 2 节定义的排除方）外，其他主体均可按 MIT 式宽松条款自由使用、修改、商用和再分发；对排除方的文本与数据挖掘（TDM）权利按许可证条款全部保留。语料、预训练模型和第三方依赖分别遵循各自的使用条款。
