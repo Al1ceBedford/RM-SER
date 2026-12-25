@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "Please cite the RM-SER manuscript when using this implementation."
 title: "RM-SER: Residual Multimodal Speech Emotion Recognition via Physical Acoustic Features"
 type: software
-license: "LicenseRef-MIT-NC"
+license: "LicenseRef-MITNC-1.1"
 authors:
   - family-names: Xu
     given-names: Guojie
